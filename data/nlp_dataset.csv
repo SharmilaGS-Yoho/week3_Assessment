@@ -1,0 +1,301 @@
+text,category,group
+I was charged twice for my monthly payment,Billing,Billing_0
+Please help me. I was charged twice for my monthly payment Please help.,Billing,Billing_0
+"Hello, I was charged twice for my monthly payment This is urgent.",Billing,Billing_0
+I need support because I was charged twice for my monthly payment Thank you.,Billing,Billing_0
+Can you check this issue? I was charged twice for my monthly payment Please resolve this.,Billing,Billing_0
+My payment was deducted but the order failed,Billing,Billing_1
+Please help me. My payment was deducted but the order failed Please help.,Billing,Billing_1
+"Hello, My payment was deducted but the order failed This is urgent.",Billing,Billing_1
+I need support because My payment was deducted but the order failed Thank you.,Billing,Billing_1
+Can you check this issue? My payment was deducted but the order failed Please resolve this.,Billing,Billing_1
+I need a refund for an incorrect transaction,Billing,Billing_2
+Please help me. I need a refund for an incorrect transaction Please help.,Billing,Billing_2
+"Hello, I need a refund for an incorrect transaction This is urgent.",Billing,Billing_2
+I need support because I need a refund for an incorrect transaction Thank you.,Billing,Billing_2
+Can you check this issue? I need a refund for an incorrect transaction Please resolve this.,Billing,Billing_2
+The invoice amount is higher than expected,Billing,Billing_3
+Please help me. The invoice amount is higher than expected Please help.,Billing,Billing_3
+"Hello, The invoice amount is higher than expected This is urgent.",Billing,Billing_3
+I need support because The invoice amount is higher than expected Thank you.,Billing,Billing_3
+Can you check this issue? The invoice amount is higher than expected Please resolve this.,Billing,Billing_3
+Why was an extra fee added to my bill,Billing,Billing_4
+Please help me. Why was an extra fee added to my bill Please help.,Billing,Billing_4
+"Hello, Why was an extra fee added to my bill This is urgent.",Billing,Billing_4
+I need support because Why was an extra fee added to my bill Thank you.,Billing,Billing_4
+Can you check this issue? Why was an extra fee added to my bill Please resolve this.,Billing,Billing_4
+My credit card payment was declined,Billing,Billing_5
+Please help me. My credit card payment was declined Please help.,Billing,Billing_5
+"Hello, My credit card payment was declined This is urgent.",Billing,Billing_5
+I need support because My credit card payment was declined Thank you.,Billing,Billing_5
+Can you check this issue? My credit card payment was declined Please resolve this.,Billing,Billing_5
+I cannot download my payment receipt,Billing,Billing_6
+Please help me. I cannot download my payment receipt Please help.,Billing,Billing_6
+"Hello, I cannot download my payment receipt This is urgent.",Billing,Billing_6
+I need support because I cannot download my payment receipt Thank you.,Billing,Billing_6
+Can you check this issue? I cannot download my payment receipt Please resolve this.,Billing,Billing_6
+Please correct the amount on my invoice,Billing,Billing_7
+Please help me. Please correct the amount on my invoice Please help.,Billing,Billing_7
+"Hello, Please correct the amount on my invoice This is urgent.",Billing,Billing_7
+I need support because Please correct the amount on my invoice Thank you.,Billing,Billing_7
+Can you check this issue? Please correct the amount on my invoice Please resolve this.,Billing,Billing_7
+I received an unexpected billing charge,Billing,Billing_8
+Please help me. I received an unexpected billing charge Please help.,Billing,Billing_8
+"Hello, I received an unexpected billing charge This is urgent.",Billing,Billing_8
+I need support because I received an unexpected billing charge Thank you.,Billing,Billing_8
+Can you check this issue? I received an unexpected billing charge Please resolve this.,Billing,Billing_8
+My refund has not arrived in my bank account,Billing,Billing_9
+Please help me. My refund has not arrived in my bank account Please help.,Billing,Billing_9
+"Hello, My refund has not arrived in my bank account This is urgent.",Billing,Billing_9
+I need support because My refund has not arrived in my bank account Thank you.,Billing,Billing_9
+Can you check this issue? My refund has not arrived in my bank account Please resolve this.,Billing,Billing_9
+The transaction appears twice in my statement,Billing,Billing_10
+Please help me. The transaction appears twice in my statement Please help.,Billing,Billing_10
+"Hello, The transaction appears twice in my statement This is urgent.",Billing,Billing_10
+I need support because The transaction appears twice in my statement Thank you.,Billing,Billing_10
+Can you check this issue? The transaction appears twice in my statement Please resolve this.,Billing,Billing_10
+I need clarification about the service charges,Billing,Billing_11
+Please help me. I need clarification about the service charges Please help.,Billing,Billing_11
+"Hello, I need clarification about the service charges This is urgent.",Billing,Billing_11
+I need support because I need clarification about the service charges Thank you.,Billing,Billing_11
+Can you check this issue? I need clarification about the service charges Please resolve this.,Billing,Billing_11
+I cannot log into my personal account,Account,Account_0
+Please help me. I cannot log into my personal account Please help.,Account,Account_0
+"Hello, I cannot log into my personal account This is urgent.",Account,Account_0
+I need support because I cannot log into my personal account Thank you.,Account,Account_0
+Can you check this issue? I cannot log into my personal account Please resolve this.,Account,Account_0
+Please help me reset my account password,Account,Account_1
+Please help me. Please help me reset my account password Please help.,Account,Account_1
+"Hello, Please help me reset my account password This is urgent.",Account,Account_1
+I need support because Please help me reset my account password Thank you.,Account,Account_1
+Can you check this issue? Please help me reset my account password Please resolve this.,Account,Account_1
+My user account has been locked,Account,Account_2
+Please help me. My user account has been locked Please help.,Account,Account_2
+"Hello, My user account has been locked This is urgent.",Account,Account_2
+I need support because My user account has been locked Thank you.,Account,Account_2
+Can you check this issue? My user account has been locked Please resolve this.,Account,Account_2
+I want to update my profile information,Account,Account_3
+Please help me. I want to update my profile information Please help.,Account,Account_3
+"Hello, I want to update my profile information This is urgent.",Account,Account_3
+I need support because I want to update my profile information Thank you.,Account,Account_3
+Can you check this issue? I want to update my profile information Please resolve this.,Account,Account_3
+I forgot my registered email address,Account,Account_4
+Please help me. I forgot my registered email address Please help.,Account,Account_4
+"Hello, I forgot my registered email address This is urgent.",Account,Account_4
+I need support because I forgot my registered email address Thank you.,Account,Account_4
+Can you check this issue? I forgot my registered email address Please resolve this.,Account,Account_4
+How can I change my login password,Account,Account_5
+Please help me. How can I change my login password Please help.,Account,Account_5
+"Hello, How can I change my login password This is urgent.",Account,Account_5
+I need support because How can I change my login password Thank you.,Account,Account_5
+Can you check this issue? How can I change my login password Please resolve this.,Account,Account_5
+My profile details are incorrect,Account,Account_6
+Please help me. My profile details are incorrect Please help.,Account,Account_6
+"Hello, My profile details are incorrect This is urgent.",Account,Account_6
+I need support because My profile details are incorrect Thank you.,Account,Account_6
+Can you check this issue? My profile details are incorrect Please resolve this.,Account,Account_6
+I cannot complete account verification,Account,Account_7
+Please help me. I cannot complete account verification Please help.,Account,Account_7
+"Hello, I cannot complete account verification This is urgent.",Account,Account_7
+I need support because I cannot complete account verification Thank you.,Account,Account_7
+Can you check this issue? I cannot complete account verification Please resolve this.,Account,Account_7
+Please help me delete my user account,Account,Account_8
+Please help me. Please help me delete my user account Please help.,Account,Account_8
+"Hello, Please help me delete my user account This is urgent.",Account,Account_8
+I need support because Please help me delete my user account Thank you.,Account,Account_8
+Can you check this issue? Please help me delete my user account Please resolve this.,Account,Account_8
+I want to change my registered phone number,Account,Account_9
+Please help me. I want to change my registered phone number Please help.,Account,Account_9
+"Hello, I want to change my registered phone number This is urgent.",Account,Account_9
+I need support because I want to change my registered phone number Thank you.,Account,Account_9
+Can you check this issue? I want to change my registered phone number Please resolve this.,Account,Account_9
+My login credentials are not working,Account,Account_10
+Please help me. My login credentials are not working Please help.,Account,Account_10
+"Hello, My login credentials are not working This is urgent.",Account,Account_10
+I need support because My login credentials are not working Thank you.,Account,Account_10
+Can you check this issue? My login credentials are not working Please resolve this.,Account,Account_10
+I need to recover access to my account,Account,Account_11
+Please help me. I need to recover access to my account Please help.,Account,Account_11
+"Hello, I need to recover access to my account This is urgent.",Account,Account_11
+I need support because I need to recover access to my account Thank you.,Account,Account_11
+Can you check this issue? I need to recover access to my account Please resolve this.,Account,Account_11
+My order has not been delivered,Delivery,Delivery_0
+Please help me. My order has not been delivered Please help.,Delivery,Delivery_0
+"Hello, My order has not been delivered This is urgent.",Delivery,Delivery_0
+I need support because My order has not been delivered Thank you.,Delivery,Delivery_0
+Can you check this issue? My order has not been delivered Please resolve this.,Delivery,Delivery_0
+Where is my shipment currently located,Delivery,Delivery_1
+Please help me. Where is my shipment currently located Please help.,Delivery,Delivery_1
+"Hello, Where is my shipment currently located This is urgent.",Delivery,Delivery_1
+I need support because Where is my shipment currently located Thank you.,Delivery,Delivery_1
+Can you check this issue? Where is my shipment currently located Please resolve this.,Delivery,Delivery_1
+The package arrived damaged,Delivery,Delivery_2
+Please help me. The package arrived damaged Please help.,Delivery,Delivery_2
+"Hello, The package arrived damaged This is urgent.",Delivery,Delivery_2
+I need support because The package arrived damaged Thank you.,Delivery,Delivery_2
+Can you check this issue? The package arrived damaged Please resolve this.,Delivery,Delivery_2
+My delivery is delayed,Delivery,Delivery_3
+Please help me. My delivery is delayed Please help.,Delivery,Delivery_3
+"Hello, My delivery is delayed This is urgent.",Delivery,Delivery_3
+I need support because My delivery is delayed Thank you.,Delivery,Delivery_3
+Can you check this issue? My delivery is delayed Please resolve this.,Delivery,Delivery_3
+I received the wrong product,Delivery,Delivery_4
+Please help me. I received the wrong product Please help.,Delivery,Delivery_4
+"Hello, I received the wrong product This is urgent.",Delivery,Delivery_4
+I need support because I received the wrong product Thank you.,Delivery,Delivery_4
+Can you check this issue? I received the wrong product Please resolve this.,Delivery,Delivery_4
+Please update my shipping address,Delivery,Delivery_5
+Please help me. Please update my shipping address Please help.,Delivery,Delivery_5
+"Hello, Please update my shipping address This is urgent.",Delivery,Delivery_5
+I need support because Please update my shipping address Thank you.,Delivery,Delivery_5
+Can you check this issue? Please update my shipping address Please resolve this.,Delivery,Delivery_5
+The tracking information is not updating,Delivery,Delivery_6
+Please help me. The tracking information is not updating Please help.,Delivery,Delivery_6
+"Hello, The tracking information is not updating This is urgent.",Delivery,Delivery_6
+I need support because The tracking information is not updating Thank you.,Delivery,Delivery_6
+Can you check this issue? The tracking information is not updating Please resolve this.,Delivery,Delivery_6
+My package appears to be missing,Delivery,Delivery_7
+Please help me. My package appears to be missing Please help.,Delivery,Delivery_7
+"Hello, My package appears to be missing This is urgent.",Delivery,Delivery_7
+I need support because My package appears to be missing Thank you.,Delivery,Delivery_7
+Can you check this issue? My package appears to be missing Please resolve this.,Delivery,Delivery_7
+I want to reschedule my delivery,Delivery,Delivery_8
+Please help me. I want to reschedule my delivery Please help.,Delivery,Delivery_8
+"Hello, I want to reschedule my delivery This is urgent.",Delivery,Delivery_8
+I need support because I want to reschedule my delivery Thank you.,Delivery,Delivery_8
+Can you check this issue? I want to reschedule my delivery Please resolve this.,Delivery,Delivery_8
+The courier has not contacted me,Delivery,Delivery_9
+Please help me. The courier has not contacted me Please help.,Delivery,Delivery_9
+"Hello, The courier has not contacted me This is urgent.",Delivery,Delivery_9
+I need support because The courier has not contacted me Thank you.,Delivery,Delivery_9
+Can you check this issue? The courier has not contacted me Please resolve this.,Delivery,Delivery_9
+My parcel has not reached the destination,Delivery,Delivery_10
+Please help me. My parcel has not reached the destination Please help.,Delivery,Delivery_10
+"Hello, My parcel has not reached the destination This is urgent.",Delivery,Delivery_10
+I need support because My parcel has not reached the destination Thank you.,Delivery,Delivery_10
+Can you check this issue? My parcel has not reached the destination Please resolve this.,Delivery,Delivery_10
+The delivery status shows an incorrect location,Delivery,Delivery_11
+Please help me. The delivery status shows an incorrect location Please help.,Delivery,Delivery_11
+"Hello, The delivery status shows an incorrect location This is urgent.",Delivery,Delivery_11
+I need support because The delivery status shows an incorrect location Thank you.,Delivery,Delivery_11
+Can you check this issue? The delivery status shows an incorrect location Please resolve this.,Delivery,Delivery_11
+The application crashes when I open it,Technical,Technical_0
+Please help me. The application crashes when I open it Please help.,Technical,Technical_0
+"Hello, The application crashes when I open it This is urgent.",Technical,Technical_0
+I need support because The application crashes when I open it Thank you.,Technical,Technical_0
+Can you check this issue? The application crashes when I open it Please resolve this.,Technical,Technical_0
+The website is not loading properly,Technical,Technical_1
+Please help me. The website is not loading properly Please help.,Technical,Technical_1
+"Hello, The website is not loading properly This is urgent.",Technical,Technical_1
+I need support because The website is not loading properly Thank you.,Technical,Technical_1
+Can you check this issue? The website is not loading properly Please resolve this.,Technical,Technical_1
+I get an error while submitting the form,Technical,Technical_2
+Please help me. I get an error while submitting the form Please help.,Technical,Technical_2
+"Hello, I get an error while submitting the form This is urgent.",Technical,Technical_2
+I need support because I get an error while submitting the form Thank you.,Technical,Technical_2
+Can you check this issue? I get an error while submitting the form Please resolve this.,Technical,Technical_2
+The application is running very slowly,Technical,Technical_3
+Please help me. The application is running very slowly Please help.,Technical,Technical_3
+"Hello, The application is running very slowly This is urgent.",Technical,Technical_3
+I need support because The application is running very slowly Thank you.,Technical,Technical_3
+Can you check this issue? The application is running very slowly Please resolve this.,Technical,Technical_3
+I cannot upload my documents,Technical,Technical_4
+Please help me. I cannot upload my documents Please help.,Technical,Technical_4
+"Hello, I cannot upload my documents This is urgent.",Technical,Technical_4
+I need support because I cannot upload my documents Thank you.,Technical,Technical_4
+Can you check this issue? I cannot upload my documents Please resolve this.,Technical,Technical_4
+The search feature is not working,Technical,Technical_5
+Please help me. The search feature is not working Please help.,Technical,Technical_5
+"Hello, The search feature is not working This is urgent.",Technical,Technical_5
+I need support because The search feature is not working Thank you.,Technical,Technical_5
+Can you check this issue? The search feature is not working Please resolve this.,Technical,Technical_5
+I am unable to access the dashboard,Technical,Technical_6
+Please help me. I am unable to access the dashboard Please help.,Technical,Technical_6
+"Hello, I am unable to access the dashboard This is urgent.",Technical,Technical_6
+I need support because I am unable to access the dashboard Thank you.,Technical,Technical_6
+Can you check this issue? I am unable to access the dashboard Please resolve this.,Technical,Technical_6
+The page displays a blank screen,Technical,Technical_7
+Please help me. The page displays a blank screen Please help.,Technical,Technical_7
+"Hello, The page displays a blank screen This is urgent.",Technical,Technical_7
+I need support because The page displays a blank screen Thank you.,Technical,Technical_7
+Can you check this issue? The page displays a blank screen Please resolve this.,Technical,Technical_7
+The application keeps freezing,Technical,Technical_8
+Please help me. The application keeps freezing Please help.,Technical,Technical_8
+"Hello, The application keeps freezing This is urgent.",Technical,Technical_8
+I need support because The application keeps freezing Thank you.,Technical,Technical_8
+Can you check this issue? The application keeps freezing Please resolve this.,Technical,Technical_8
+I found a software bug on the website,Technical,Technical_9
+Please help me. I found a software bug on the website Please help.,Technical,Technical_9
+"Hello, I found a software bug on the website This is urgent.",Technical,Technical_9
+I need support because I found a software bug on the website Thank you.,Technical,Technical_9
+Can you check this issue? I found a software bug on the website Please resolve this.,Technical,Technical_9
+The mobile application stops responding,Technical,Technical_10
+Please help me. The mobile application stops responding Please help.,Technical,Technical_10
+"Hello, The mobile application stops responding This is urgent.",Technical,Technical_10
+I need support because The mobile application stops responding Thank you.,Technical,Technical_10
+Can you check this issue? The mobile application stops responding Please resolve this.,Technical,Technical_10
+The system displays an unexpected error,Technical,Technical_11
+Please help me. The system displays an unexpected error Please help.,Technical,Technical_11
+"Hello, The system displays an unexpected error This is urgent.",Technical,Technical_11
+I need support because The system displays an unexpected error Thank you.,Technical,Technical_11
+Can you check this issue? The system displays an unexpected error Please resolve this.,Technical,Technical_11
+I want to cancel my subscription,Subscription,Subscription_0
+Please help me. I want to cancel my subscription Please help.,Subscription,Subscription_0
+"Hello, I want to cancel my subscription This is urgent.",Subscription,Subscription_0
+I need support because I want to cancel my subscription Thank you.,Subscription,Subscription_0
+Can you check this issue? I want to cancel my subscription Please resolve this.,Subscription,Subscription_0
+How can I upgrade my subscription plan,Subscription,Subscription_1
+Please help me. How can I upgrade my subscription plan Please help.,Subscription,Subscription_1
+"Hello, How can I upgrade my subscription plan This is urgent.",Subscription,Subscription_1
+I need support because How can I upgrade my subscription plan Thank you.,Subscription,Subscription_1
+Can you check this issue? How can I upgrade my subscription plan Please resolve this.,Subscription,Subscription_1
+My subscription expired unexpectedly,Subscription,Subscription_2
+Please help me. My subscription expired unexpectedly Please help.,Subscription,Subscription_2
+"Hello, My subscription expired unexpectedly This is urgent.",Subscription,Subscription_2
+I need support because My subscription expired unexpectedly Thank you.,Subscription,Subscription_2
+Can you check this issue? My subscription expired unexpectedly Please resolve this.,Subscription,Subscription_2
+I want to renew my membership,Subscription,Subscription_3
+Please help me. I want to renew my membership Please help.,Subscription,Subscription_3
+"Hello, I want to renew my membership This is urgent.",Subscription,Subscription_3
+I need support because I want to renew my membership Thank you.,Subscription,Subscription_3
+Can you check this issue? I want to renew my membership Please resolve this.,Subscription,Subscription_3
+Please explain the available subscription plans,Subscription,Subscription_4
+Please help me. Please explain the available subscription plans Please help.,Subscription,Subscription_4
+"Hello, Please explain the available subscription plans This is urgent.",Subscription,Subscription_4
+I need support because Please explain the available subscription plans Thank you.,Subscription,Subscription_4
+Can you check this issue? Please explain the available subscription plans Please resolve this.,Subscription,Subscription_4
+I cannot activate my subscription,Subscription,Subscription_5
+Please help me. I cannot activate my subscription Please help.,Subscription,Subscription_5
+"Hello, I cannot activate my subscription This is urgent.",Subscription,Subscription_5
+I need support because I cannot activate my subscription Thank you.,Subscription,Subscription_5
+Can you check this issue? I cannot activate my subscription Please resolve this.,Subscription,Subscription_5
+How do I pause my membership,Subscription,Subscription_6
+Please help me. How do I pause my membership Please help.,Subscription,Subscription_6
+"Hello, How do I pause my membership This is urgent.",Subscription,Subscription_6
+I need support because How do I pause my membership Thank you.,Subscription,Subscription_6
+Can you check this issue? How do I pause my membership Please resolve this.,Subscription,Subscription_6
+I want to downgrade my subscription,Subscription,Subscription_7
+Please help me. I want to downgrade my subscription Please help.,Subscription,Subscription_7
+"Hello, I want to downgrade my subscription This is urgent.",Subscription,Subscription_7
+I need support because I want to downgrade my subscription Thank you.,Subscription,Subscription_7
+Can you check this issue? I want to downgrade my subscription Please resolve this.,Subscription,Subscription_7
+My premium membership is not active,Subscription,Subscription_8
+Please help me. My premium membership is not active Please help.,Subscription,Subscription_8
+"Hello, My premium membership is not active This is urgent.",Subscription,Subscription_8
+I need support because My premium membership is not active Thank you.,Subscription,Subscription_8
+Can you check this issue? My premium membership is not active Please resolve this.,Subscription,Subscription_8
+Please help me change my subscription plan,Subscription,Subscription_9
+Please help me. Please help me change my subscription plan Please help.,Subscription,Subscription_9
+"Hello, Please help me change my subscription plan This is urgent.",Subscription,Subscription_9
+I need support because Please help me change my subscription plan Thank you.,Subscription,Subscription_9
+Can you check this issue? Please help me change my subscription plan Please resolve this.,Subscription,Subscription_9
+I need information about my membership renewal,Subscription,Subscription_10
+Please help me. I need information about my membership renewal Please help.,Subscription,Subscription_10
+"Hello, I need information about my membership renewal This is urgent.",Subscription,Subscription_10
+I need support because I need information about my membership renewal Thank you.,Subscription,Subscription_10
+Can you check this issue? I need information about my membership renewal Please resolve this.,Subscription,Subscription_10
+How can I switch to an annual subscription,Subscription,Subscription_11
+Please help me. How can I switch to an annual subscription Please help.,Subscription,Subscription_11
+"Hello, How can I switch to an annual subscription This is urgent.",Subscription,Subscription_11
+I need support because How can I switch to an annual subscription Thank you.,Subscription,Subscription_11
+Can you check this issue? How can I switch to an annual subscription Please resolve this.,Subscription,Subscription_11

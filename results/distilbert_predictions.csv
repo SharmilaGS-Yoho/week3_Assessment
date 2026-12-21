@@ -1,0 +1,61 @@
+text,actual_category,predicted_category
+I was charged twice for my monthly payment,Billing,Billing
+Please help me. I was charged twice for my monthly payment Please help.,Billing,Billing
+"Hello, I was charged twice for my monthly payment This is urgent.",Billing,Billing
+I need support because I was charged twice for my monthly payment Thank you.,Billing,Billing
+Can you check this issue? I was charged twice for my monthly payment Please resolve this.,Billing,Billing
+My payment was deducted but the order failed,Billing,Billing
+Please help me. My payment was deducted but the order failed Please help.,Billing,Billing
+"Hello, My payment was deducted but the order failed This is urgent.",Billing,Billing
+I need support because My payment was deducted but the order failed Thank you.,Billing,Billing
+Can you check this issue? My payment was deducted but the order failed Please resolve this.,Billing,Billing
+I cannot log into my personal account,Account,Account
+Please help me. I cannot log into my personal account Please help.,Account,Account
+"Hello, I cannot log into my personal account This is urgent.",Account,Account
+I need support because I cannot log into my personal account Thank you.,Account,Account
+Can you check this issue? I cannot log into my personal account Please resolve this.,Account,Account
+I want to update my profile information,Account,Account
+Please help me. I want to update my profile information Please help.,Account,Account
+"Hello, I want to update my profile information This is urgent.",Account,Account
+I need support because I want to update my profile information Thank you.,Account,Account
+Can you check this issue? I want to update my profile information Please resolve this.,Account,Account
+My package appears to be missing,Delivery,Delivery
+Please help me. My package appears to be missing Please help.,Delivery,Delivery
+"Hello, My package appears to be missing This is urgent.",Delivery,Delivery
+I need support because My package appears to be missing Thank you.,Delivery,Delivery
+Can you check this issue? My package appears to be missing Please resolve this.,Delivery,Delivery
+The application crashes when I open it,Technical,Technical
+Please help me. The application crashes when I open it Please help.,Technical,Technical
+"Hello, The application crashes when I open it This is urgent.",Technical,Technical
+I need support because The application crashes when I open it Thank you.,Technical,Technical
+Can you check this issue? The application crashes when I open it Please resolve this.,Technical,Technical
+I cannot upload my documents,Technical,Account
+Please help me. I cannot upload my documents Please help.,Technical,Account
+"Hello, I cannot upload my documents This is urgent.",Technical,Account
+I need support because I cannot upload my documents Thank you.,Technical,Account
+Can you check this issue? I cannot upload my documents Please resolve this.,Technical,Account
+The page displays a blank screen,Technical,Technical
+Please help me. The page displays a blank screen Please help.,Technical,Technical
+"Hello, The page displays a blank screen This is urgent.",Technical,Technical
+I need support because The page displays a blank screen Thank you.,Technical,Technical
+Can you check this issue? The page displays a blank screen Please resolve this.,Technical,Technical
+The mobile application stops responding,Technical,Technical
+Please help me. The mobile application stops responding Please help.,Technical,Technical
+"Hello, The mobile application stops responding This is urgent.",Technical,Technical
+I need support because The mobile application stops responding Thank you.,Technical,Technical
+Can you check this issue? The mobile application stops responding Please resolve this.,Technical,Technical
+I want to cancel my subscription,Subscription,Subscription
+Please help me. I want to cancel my subscription Please help.,Subscription,Subscription
+"Hello, I want to cancel my subscription This is urgent.",Subscription,Subscription
+I need support because I want to cancel my subscription Thank you.,Subscription,Subscription
+Can you check this issue? I want to cancel my subscription Please resolve this.,Subscription,Subscription
+I want to downgrade my subscription,Subscription,Subscription
+Please help me. I want to downgrade my subscription Please help.,Subscription,Subscription
+"Hello, I want to downgrade my subscription This is urgent.",Subscription,Subscription
+I need support because I want to downgrade my subscription Thank you.,Subscription,Subscription
+Can you check this issue? I want to downgrade my subscription Please resolve this.,Subscription,Subscription
+My premium membership is not active,Subscription,Subscription
+Please help me. My premium membership is not active Please help.,Subscription,Subscription
+"Hello, My premium membership is not active This is urgent.",Subscription,Subscription
+I need support because My premium membership is not active Thank you.,Subscription,Subscription
+Can you check this issue? My premium membership is not active Please resolve this.,Subscription,Subscription
